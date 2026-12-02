@@ -58,7 +58,7 @@ export default function TeamPage() {
                     <strong>Lucrează:</strong> {workDaysLabel(m)}
                   </p>
                   <Link className="btn btn--sm" href={`/programare/?specialist=${m.id}`}>
-                    Programează-te la {m.name.split(" ")[0]}
+                    Programează-te la {m.name.replace(/\s*\[exemplu\]$/, "")}
                   </Link>
                 </div>
               </article>
@@ -81,7 +81,7 @@ export default function TeamPage() {
                   <th scope="col">Serviciu</th>
                   {staff.map((m) => (
                     <th scope="col" key={m.id}>
-                      {m.name.split(" ")[0]}
+                      {m.name.replace(/\s*\[exemplu\]$/, "")}
                     </th>
                   ))}
                 </tr>

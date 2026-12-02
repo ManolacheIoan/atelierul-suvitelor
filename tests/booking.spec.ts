@@ -14,9 +14,9 @@ test("flux complet: mai multe servicii, specialist ales, zi, oră, date, confirm
   await next(page);
 
   // Doar specialiștii care fac ambele servicii.
-  await expect(page.getByRole("radio", { name: /Radu Ciobanu/ })).toBeVisible();
-  await expect(page.getByRole("radio", { name: /Ioana Mareș/ })).toHaveCount(0);
-  await page.getByRole("radio", { name: /Radu Ciobanu/ }).check();
+  await expect(page.getByRole("radio", { name: /Master barber \[exemplu\]/ })).toBeVisible();
+  await expect(page.getByRole("radio", { name: /Hair stylist senior \[exemplu\]/ })).toHaveCount(0);
+  await page.getByRole("radio", { name: /Master barber \[exemplu\]/ }).check();
   await next(page);
 
   // Duminica și zilele închise nu pot fi alese.
@@ -33,7 +33,7 @@ test("flux complet: mai multe servicii, specialist ales, zi, oră, date, confirm
   await expect(page.getByRole("heading", { name: "Programarea e înregistrată" })).toBeFocused();
   await expect(page.getByText("Nu trimitem SMS sau e-mail de confirmare")).toBeVisible();
   const details = page.locator(".confirm__details");
-  await expect(details).toContainText("Radu Ciobanu");
+  await expect(details).toContainText("Master barber [exemplu]");
   await expect(details).toContainText(`ora ${time}`);
   await expect(details).toContainText("Tuns bărbați, Barbă");
   await expect(details).toContainText("120 lei");
@@ -120,7 +120,7 @@ test("„oricine”: programarea primește automat un specialist liber", async (
   await next(page);
   await fillContact(page);
   await page.getByRole("button", { name: "Confirmă programarea" }).click();
-  await expect(page.locator(".confirm__details")).toContainText(/Ioana Mareș|Elena Pavel/);
+  await expect(page.locator(".confirm__details")).toContainText(/Hair stylist senior \[exemplu\]|Hair stylist \[exemplu\]/);
 });
 
 test("tastatura: calendarul și orele se folosesc doar cu tastatura", async ({ page }) => {

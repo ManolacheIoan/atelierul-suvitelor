@@ -87,6 +87,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <a href="#continut" className="skip-link">
           Sari la conținut
         </a>
+        <div className="demo-band" role="note">Site demonstrativ realizat de Manotek — firmă fictivă</div>
         <Header />
         <ViewTransition default="pagina">
           <main id="continut" tabIndex={-1}>

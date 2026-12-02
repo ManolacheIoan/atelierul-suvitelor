@@ -45,14 +45,14 @@ export const site = {
     "Tunsori, culoare, coafuri de eveniment și bărbierit clasic, pentru femei, bărbați și adolescenți, într-un atelier cald din Galați.",
   city: "Galați",
   area: "zona Centru, aproape de Faleza Dunării",
-  address: "Str. Șuvițelor nr. 7, Galați",
+  address: "Str. Exemplu nr. 7, Galați",
   /** Număr afișat și număr pentru linkul tel: (format internațional). */
-  phoneDisplay: "0236 000 700",
-  phoneHref: "+40236000700",
-  email: "salut@atelierulsuvitelor.ro",
+  phoneDisplay: "0236 XXX XXX",
+  phoneHref: "+40700000000",
+  email: "contact@exemplu.ro",
   socials: [
-    { label: "Instagram", handle: "@atelierulsuvitelor" },
-    { label: "Facebook", handle: "Atelierul Suvitelor Galati" },
+    { label: "Instagram", handle: "@exemplu" },
+    { label: "Facebook", handle: "exemplu" },
   ],
 } as const;
 

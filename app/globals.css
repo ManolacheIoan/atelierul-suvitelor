@@ -2569,3 +2569,14 @@ textarea.input {
   display: flex;
   font-weight: 400;
 }
+
+/* Banda „site demonstrativ” de deasupra antetului */
+.demo-band {
+  background: #2b1d2a;
+  color: #fff8f2;
+  font-size: 12px;
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+  text-align: center;
+  padding: 6px 12px;
+}

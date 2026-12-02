@@ -48,7 +48,7 @@ export interface StaffMember {
 export const staff: StaffMember[] = [
   {
     id: "ioana",
-    name: "Ioana Mareș",
+    name: "Hair stylist senior [exemplu]",
     role: "Hair stylist senior și coloristă",
     specialties: ["Balayage", "Vopsit", "Corecții de culoare"],
     bio: "Lucrează cu culoarea de 12 ani și îți spune sincer ce nuanță ți se potrivește, chiar dacă nu e cea din poză.",
@@ -67,7 +67,7 @@ export const staff: StaffMember[] = [
   },
   {
     id: "radu",
-    name: "Radu Ciobanu",
+    name: "Master barber [exemplu]",
     role: "Master barber",
     specialties: ["Fade", "Barbă cu brici", "Tunsori clasice"],
     bio: "Vine din școala clasică de barbershop. Un fade de-al lui ține curat și după trei săptămâni.",
@@ -77,7 +77,7 @@ export const staff: StaffMember[] = [
   },
   {
     id: "bianca",
-    name: "Bianca Tudose",
+    name: "Stilistă de eveniment [exemplu]",
     role: "Stilistă coafuri de eveniment",
     specialties: ["Coafuri de mireasă", "Onduleuri", "Tratamente"],
     bio: "Mirese, nașe, absolvente: Bianca face coafuri care rezistă la dans până dimineața.",
@@ -94,7 +94,7 @@ export const staff: StaffMember[] = [
   },
   {
     id: "matei",
-    name: "Matei Dobre",
+    name: "Barber [exemplu]",
     role: "Barber și stilist pentru adolescenți",
     specialties: ["Tunsori moderne", "Copii și adolescenți", "Texturi"],
     bio: "Adolescenții vin cu poze de pe telefon; Matei pleacă de la ele și adaptează stilul la părul lor.",
@@ -104,7 +104,7 @@ export const staff: StaffMember[] = [
   },
   {
     id: "elena",
-    name: "Elena Pavel",
+    name: "Hair stylist [exemplu]",
     role: "Hair stylist",
     specialties: ["Tunsori scurte", "Bob-uri", "Copii"],
     bio: "Specialistă în tunsori scurte, precise. Cei mici o îndrăgesc pentru că le explică fiecare pas.",
